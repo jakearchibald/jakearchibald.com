@@ -8,7 +8,7 @@
     "serve": "serve -C -c ./../../../serve.json .tmp/build/static",
     "prepare": "husky install",
     "deploy": "npm run build && wrangler deploy",
-    "preview-cf": "wrangler dev"
+    "preview-cf": "npm run build && wrangler dev"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.0.3",
